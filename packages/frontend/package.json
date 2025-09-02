@@ -16,7 +16,7 @@
     "deploy:arweave": "ARWEAVE_DEPLOYMENT=true pnpm run build && pnpx arkb deploy ./dist -w ./arweave-keyfile.json --auto-confirm"
   },
   "dependencies": {
-    "@mysten/dapp-kit": "^0.16.5",
+    "@mysten/dapp-kit": "^0.17.6",
     "@mysten/sui": "^1.30.1",
     "@mysten/wallet-standard": "^0.15.2",
     "@radix-ui/react-select": "^2.2.5",
